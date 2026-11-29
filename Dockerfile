@@ -1,4 +1,4 @@
-FROM --platform=$BUILDPLATFORM oven/bun:1.4.4-alpine AS bun
+FROM --platform=$BUILDPLATFORM oven/bun:1.4.5-alpine AS bun
 
 FROM --platform=$BUILDPLATFORM node:24.12-alpine AS build
 
